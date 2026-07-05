@@ -57,12 +57,12 @@ export function DialogBox({
       exit={{ opacity: 0, y: 80 }}
       className="fixed bottom-6 left-0 w-full z-50 flex justify-center px-4"
     >
-      <div className="w-full max-w-5xl flex items-end gap-6 relative">
+      <div className="w-full max-w-5xl flex items-end gap-3 sm:gap-6 relative">
         {/* ARVA Character Portrait (Directly on the left of bubble, non-overlapping) */}
         <motion.div 
           animate={{ y: [0, -6, 0] }}
           transition={{ repeat: Infinity, duration: 4, ease: "easeInOut" }}
-          className="w-24 h-24 sm:w-36 sm:h-36 flex-shrink-0 relative overflow-hidden rounded-2xl border-4 border-primary shadow-neon-cyan bg-background/90"
+          className="w-16 h-16 sm:w-36 sm:h-36 flex-shrink-0 relative overflow-hidden rounded-xl sm:rounded-2xl border-2 sm:border-4 border-primary shadow-neon-cyan bg-background/90"
         >
           <img src="/OWL.png" alt="ARVA" className="w-full h-full object-contain p-1" />
         </motion.div>
@@ -70,8 +70,8 @@ export function DialogBox({
         {/* Dialog Panel Skewed */}
         <div className="flex-1 relative">
           {/* Speaker Name Tag */}
-          <div className="inline-block bg-primary border-l-4 border-r-4 border-white text-background px-6 py-1 transform -skew-x-12 mb-[-2px] relative z-20 shadow-[0_0_15px_rgba(0,240,255,0.8)] ml-6">
-            <span className="block transform skew-x-12 font-orbitron font-bold text-lg tracking-widest">
+          <div className="inline-block bg-primary border-l-2 sm:border-l-4 border-r-2 sm:border-r-4 border-white text-background px-4 py-0.5 sm:px-6 sm:py-1 transform -skew-x-12 mb-[-2px] relative z-20 shadow-[0_0_15px_rgba(0,240,255,0.8)] ml-4 sm:ml-6">
+            <span className="block transform skew-x-12 font-orbitron font-bold text-sm sm:text-lg tracking-widest">
               {speakerName}
             </span>
           </div>
@@ -79,10 +79,10 @@ export function DialogBox({
           {/* Interactive bubble panel */}
           <div 
             onClick={handleBoxClick}
-            className="glass-panel-glow border-primary bg-background/95 p-6 lg:p-8 transform -skew-x-6 relative shadow-neon-cyan cursor-pointer select-none"
+            className="glass-panel-glow border-primary bg-background/95 p-4 sm:p-6 lg:p-8 transform -skew-x-3 sm:-skew-x-6 relative shadow-neon-cyan cursor-pointer select-none"
           >
-            <div className="transform skew-x-6">
-              <div className="min-h-[70px] font-inter text-lg md:text-xl leading-relaxed text-blue-50">
+            <div className="transform skew-x-3 sm:skew-x-6">
+              <div className="min-h-[60px] sm:min-h-[70px] font-inter text-sm sm:text-lg md:text-xl leading-relaxed text-blue-50">
                 {displayedText}
                 {isTyping && (
                   <motion.span

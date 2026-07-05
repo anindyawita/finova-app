@@ -31,9 +31,11 @@ export default function StudentMap() {
       {/* Grid Tech Effect on top of bg, behind nodes */}
       <div className="absolute inset-0 opacity-15 bg-[radial-gradient(#00F0FF_1px,transparent_1px)] [background-size:30px_30px] pointer-events-none z-0" />
 
-      {/* Full-screen City Map layout */}
-      <div className="absolute inset-0 z-0 w-full h-full">
-        <CityMap />
+      {/* Full-screen City Map layout (Scrollable horizontally on mobile to preserve layout) */}
+      <div className="absolute inset-0 z-0 w-full h-full overflow-x-auto select-none">
+        <div className="w-full h-full min-w-[800px] md:min-w-0 relative">
+          <CityMap />
+        </div>
       </div>
 
       {/* Dark overlay to focus on ARVA's dialog */}
@@ -50,12 +52,12 @@ export default function StudentMap() {
       </AnimatePresence>
 
       {/* Floating Header */}
-      <div className="relative z-10 w-full flex justify-center pt-24 pointer-events-none">
-        <div className="text-center bg-black/50 backdrop-blur-md px-8 py-3 rounded-2xl border border-primary/20 pointer-events-auto shadow-neon-cyan">
-          <h1 className="text-3xl md:text-4xl font-orbitron font-extrabold text-primary text-glow-cyan tracking-wider">
+      <div className="relative z-10 w-full flex justify-center pt-20 sm:pt-24 pointer-events-none px-4">
+        <div className="text-center bg-black/50 backdrop-blur-md px-4 py-2.5 sm:px-8 sm:py-3 rounded-2xl border border-primary/20 pointer-events-auto shadow-neon-cyan max-w-sm sm:max-w-none">
+          <h1 className="text-xl sm:text-3xl md:text-4xl font-orbitron font-extrabold text-primary text-glow-cyan tracking-wider">
             Peta Operasi Finova
           </h1>
-          <p className="text-sm text-blue-200 mt-1 font-inter">
+          <p className="text-[11px] sm:text-sm text-blue-200 mt-1 font-inter">
             Pilih wilayah untuk memperbaiki kesalahan pembukuan kota
           </p>
         </div>

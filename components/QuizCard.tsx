@@ -32,9 +32,9 @@ export function QuizCard({
     <motion.div 
       initial={{ opacity: 0, scale: 0.95 }}
       animate={{ opacity: 1, scale: 1 }}
-      className="glass-panel p-8 rounded-2xl border-t-4 border-primary shadow-neon-cyan max-w-3xl w-full mx-auto"
+      className="glass-panel p-4 sm:p-8 rounded-2xl border-t-4 border-primary shadow-neon-cyan max-w-3xl w-full mx-auto"
     >
-      <h3 className="text-xl md:text-2xl font-inter text-white mb-8 leading-relaxed">
+      <h3 className="text-lg md:text-2xl font-inter text-white mb-6 md:mb-8 leading-relaxed">
         {question}
       </h3>
 
@@ -57,11 +57,11 @@ export function QuizCard({
               whileTap={!isAnswered ? { scale: 0.98 } : {}}
               onClick={() => !isAnswered && onSelect(opt.id)}
               disabled={isAnswered}
-              className={`w-full text-left p-4 rounded-xl border-2 transition-all flex justify-between items-center ${bgClass}`}
+              className={`w-full text-left p-3 sm:p-4 rounded-xl border-2 transition-all flex justify-between items-center ${bgClass}`}
             >
-              <span className="font-inter text-lg">{opt.text}</span>
-              {showCorrect && <CheckCircle2 className="text-green-500" />}
-              {showWrong && <XCircle className="text-red-500" />}
+              <span className="font-inter text-base sm:text-lg pr-2">{opt.text}</span>
+              {showCorrect && <CheckCircle2 className="text-green-500 flex-shrink-0" />}
+              {showWrong && <XCircle className="text-red-500 flex-shrink-0" />}
             </motion.button>
           );
         })}

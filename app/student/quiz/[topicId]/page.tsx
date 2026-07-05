@@ -48,7 +48,7 @@ export default function QuizBattle() {
   };
 
   return (
-    <main className="min-h-screen bg-background relative flex flex-col justify-center px-4">
+    <main className="min-h-screen bg-background relative flex flex-col justify-start pt-28 pb-20 px-4 overflow-y-auto">
       <HUD studentName="User 704" level={1} xp={0} rank="Novice" />
       
       {/* Background with glitch/grid effect */}

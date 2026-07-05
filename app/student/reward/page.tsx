@@ -39,7 +39,7 @@ export default function RewardPage() {
   }, []);
 
   return (
-    <main className="min-h-screen bg-[#0A0E27] relative flex flex-col items-center justify-center p-4 overflow-hidden">
+    <main className="min-h-screen bg-[#0A0E27] relative flex flex-col items-center justify-start pt-40 pb-20 px-4 overflow-y-auto">
       
       {/* Background Static City & Glow */}
       <div className="absolute inset-0 bg-city bg-cover bg-center opacity-30 mix-blend-screen pointer-events-none" />
@@ -56,7 +56,7 @@ export default function RewardPage() {
         animate={{ scale: 1, opacity: 1, rotateY: 0 }}
         transition={{ type: "spring", damping: 15, stiffness: 80, delay: 0.2 }}
         style={{ perspective: 1200, transformStyle: "preserve-3d" }}
-        className="glass-panel p-8 md:p-10 rounded-3xl border-2 border-accent shadow-[0_0_60px_rgba(255,209,102,0.3)] text-center relative z-10 w-full max-w-xl mt-24"
+        className="glass-panel p-4 sm:p-8 md:p-10 rounded-3xl border-2 border-accent shadow-[0_0_60px_rgba(255,209,102,0.3)] text-center relative z-10 w-full max-w-xl mt-6"
       >
         {/* Hologram glowing frame decorations */}
         <div className="absolute top-0 left-0 w-8 h-8 border-t-2 border-l-2 border-accent" />

@@ -106,7 +106,7 @@ export default function RoomDetail() {
   };
 
   return (
-    <div className="min-h-screen bg-background text-white p-8 font-inter">
+    <div className="min-h-screen bg-background text-white p-4 sm:p-8 font-inter">
       <Button variant="ghost" onClick={() => router.back()} className="mb-6">
         <ArrowLeft className="mr-2" size={18} /> Kembali ke Dashboard
       </Button>

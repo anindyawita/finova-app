@@ -39,7 +39,7 @@ export default function BossBattle() {
   };
 
   return (
-    <main className="min-h-screen bg-background relative flex flex-col justify-center px-4 overflow-hidden">
+    <main className="min-h-screen bg-background relative flex flex-col justify-start pt-28 pb-20 px-4 overflow-y-auto">
       <HUD studentName="User 704" level={10} xp={1500} rank="Master Finova" />
       
       {/* Intense Red Glitchy Background */}
@@ -72,9 +72,9 @@ export default function BossBattle() {
         </div>
 
         {/* Player HP Bar */}
-        <div className="mb-20 max-w-md">
+        <div className="mb-10 sm:mb-20 max-w-md">
           <div className="flex justify-between items-end mb-2">
-            <h3 className="text-xl font-orbitron font-bold text-primary flex items-center gap-2">
+            <h3 className="text-lg sm:text-xl font-orbitron font-bold text-primary flex items-center gap-2">
               <ShieldAlert size={20} />
               Integritas Sistem (User)
             </h3>
@@ -92,9 +92,9 @@ export default function BossBattle() {
           <motion.div 
             initial={{ y: 50, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
-            className="glass-panel p-8 rounded-2xl border-t-4 border-red-500"
+            className="glass-panel p-4 sm:p-8 rounded-2xl border-t-4 border-red-500"
           >
-            <h4 className="text-xl font-inter text-white mb-6 flex items-start gap-3">
+            <h4 className="text-base sm:text-xl font-inter text-white mb-6 flex items-start gap-3">
               <Crosshair className="text-red-500 mt-1 flex-shrink-0" />
               {question.text}
             </h4>
@@ -104,7 +104,7 @@ export default function BossBattle() {
                 <button
                   key={opt.id}
                   onClick={() => handleAttack(opt.id)}
-                  className="w-full text-left p-4 rounded-xl border-2 border-white/10 bg-surface-light hover:border-primary/50 hover:bg-primary/20 transition-all font-inter"
+                  className="w-full text-left p-3 sm:p-4 rounded-xl border-2 border-white/10 bg-surface-light hover:border-primary/50 hover:bg-primary/20 transition-all font-inter text-sm sm:text-base"
                 >
                   {opt.text}
                 </button>

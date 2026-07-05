@@ -26,13 +26,13 @@ function LoginContent() {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-background bg-city bg-cover bg-center bg-no-repeat relative">
+    <div className="min-h-screen flex items-center justify-center bg-background bg-city bg-cover bg-center bg-no-repeat relative px-4">
       <div className="absolute inset-0 bg-background/80 backdrop-blur-sm" />
       
       <motion.div
         initial={{ opacity: 0, y: 30 }}
         animate={{ opacity: 1, y: 0 }}
-        className={`relative z-10 glass-panel p-8 rounded-2xl w-full max-w-md border-t-4 ${isTeacher ? 'border-accent shadow-neon-gold' : 'border-primary shadow-neon-cyan'}`}
+        className={`relative z-10 glass-panel p-6 sm:p-8 rounded-2xl w-full max-w-md border-t-4 ${isTeacher ? 'border-accent shadow-neon-gold' : 'border-primary shadow-neon-cyan'}`}
       >
         <div className="text-center mb-8">
           <h1 className={`text-3xl font-orbitron font-bold mb-2 ${isTeacher ? 'text-accent text-glow-gold' : 'text-primary text-glow-cyan'}`}>

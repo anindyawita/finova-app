@@ -61,12 +61,12 @@ export default function TeacherDashboard() {
   };
 
   return (
-    <div className="min-h-screen bg-background text-white p-8 font-inter bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-accent/10 via-background to-background">
+    <div className="min-h-screen bg-background text-white p-4 sm:p-8 font-inter bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-accent/10 via-background to-background">
       
       {/* Header */}
-      <header className="flex justify-between items-center mb-12 border-b border-accent/20 pb-6">
+      <header className="flex flex-col sm:flex-row gap-4 justify-between items-start sm:items-center mb-12 border-b border-accent/20 pb-6">
         <div>
-          <h1 className="text-3xl font-orbitron font-bold text-accent text-glow-gold">
+          <h1 className="text-2xl sm:text-3xl font-orbitron font-bold text-accent text-glow-gold">
             Pusat Komando Guru
           </h1>
           <p className="text-blue-200 mt-2">Kelola Ruang Belajar dan pantau Siswa Anda.</p>

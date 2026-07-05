@@ -91,23 +91,23 @@ export default function Home() {
             <div className="absolute bottom-0 right-0 w-8 h-8 border-b-2 border-r-2 border-primary/50" />
 
             <div className="px-6 py-4">
-              <h1 className="text-7xl md:text-9xl font-orbitron font-extrabold tracking-widest text-glow-cyan text-white select-none flex items-center justify-center">
+              <h1 className="text-5xl sm:text-7xl md:text-9xl font-orbitron font-extrabold tracking-widest text-glow-cyan text-white select-none flex items-center justify-center">
                 {titleText}
                 <motion.span 
                   animate={{ opacity: [0, 1, 0] }}
                   transition={{ repeat: Infinity, duration: 0.8 }}
-                  className="inline-block w-2 h-12 md:h-16 bg-primary ml-2"
+                  className="inline-block w-1.5 h-8 sm:h-12 md:h-16 bg-primary ml-2"
                 />
               </h1>
-              <p className="text-blue-100 font-inter text-lg md:text-2xl mt-4 max-w-2xl mx-auto tracking-widest uppercase opacity-80">
+              <p className="text-blue-100 font-inter text-sm sm:text-lg md:text-2xl mt-4 max-w-2xl mx-auto tracking-widest uppercase opacity-80">
                 Nexus Finova AI Core
               </p>
               
-              <div className="flex flex-col sm:flex-row gap-6 justify-center mt-12">
-                <Button size="lg" onClick={() => router.push("/auth/login?role=student")} className="px-12 py-4 text-xl shadow-[0_0_30px_rgba(0,240,255,0.6)] animate-pulse-glow">
+              <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center mt-12">
+                <Button size="lg" onClick={() => router.push("/auth/login?role=student")} className="px-8 py-3 text-lg sm:px-12 sm:py-4 sm:text-xl shadow-[0_0_30px_rgba(0,240,255,0.6)] animate-pulse-glow">
                   MASUK TERMINAL
                 </Button>
-                <Button size="lg" variant="secondary" onClick={() => router.push("/auth/login?role=teacher")} className="px-12 py-4 text-xl shadow-[0_0_30px_rgba(178,75,243,0.6)]">
+                <Button size="lg" variant="secondary" onClick={() => router.push("/auth/login?role=teacher")} className="px-8 py-3 text-lg sm:px-12 sm:py-4 sm:text-xl shadow-[0_0_30px_rgba(178,75,243,0.6)]">
                   PORTAL GURU
                 </Button>
               </div>
@@ -128,12 +128,12 @@ export default function Home() {
           </div>
 
           {/* Interactive Navigation Tabs */}
-          <div className="flex justify-center gap-4 mb-12">
+          <div className="flex flex-wrap justify-center gap-2 sm:gap-4 mb-12">
             {(["features", "lore", "system"] as const).map((tab) => (
               <button
                 key={tab}
                 onClick={() => setActiveTab(tab)}
-                className={`px-6 py-3 font-orbitron text-sm tracking-wider border-b-2 transition-all uppercase ${
+                className={`px-3 py-2 sm:px-6 sm:py-3 font-orbitron text-xs sm:text-sm tracking-wider border-b-2 transition-all uppercase ${
                   activeTab === tab
                     ? "border-primary text-primary text-glow-cyan bg-primary/5"
                     : "border-white/10 text-white/50 hover:text-white"
