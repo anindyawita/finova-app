@@ -2,26 +2,57 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #0A0E27;
+    --foreground: #FFFFFF;
+  }
+
+  body {
+    @apply bg-[#0A0E27] text-white overflow-x-hidden;
+    /* Optional: custom scrollbar */
+  }
+
+  body::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  body::-webkit-scrollbar-track {
+    background: #0A0E27;
+  }
+  
+  body::-webkit-scrollbar-thumb {
+    background: rgba(0, 240, 255, 0.3);
+    border-radius: 4px;
+  }
+  
+  body::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 240, 255, 0.6);
   }
 }
 
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-}
-
 @layer utilities {
-  .text-balance {
-    text-wrap: balance;
+  .glass-panel {
+    @apply bg-surface backdrop-blur-md border border-white/10 shadow-glass;
+  }
+  
+  .glass-panel-glow {
+    @apply bg-surface backdrop-blur-md border border-primary/30 shadow-neon-cyan;
+  }
+
+  .text-glow-cyan {
+    text-shadow: 0 0 10px rgba(0, 240, 255, 0.7), 0 0 20px rgba(0, 240, 255, 0.4);
+  }
+
+  .text-glow-purple {
+    text-shadow: 0 0 10px rgba(178, 75, 243, 0.7), 0 0 20px rgba(178, 75, 243, 0.4);
+  }
+
+  .text-glow-gold {
+    text-shadow: 0 0 10px rgba(255, 209, 102, 0.7), 0 0 20px rgba(255, 209, 102, 0.4);
+  }
+
+  .text-glow-red {
+    text-shadow: 0 0 10px rgba(248, 113, 113, 0.7), 0 0 20px rgba(248, 113, 113, 0.4);
   }
 }
